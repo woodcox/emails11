@@ -67,7 +67,7 @@ I will give my loyalty to the United Kingdom and respect its rights and freedoms
 
 
 ## After the ceremony
-If you have a biometric residence permit (BRP) you must send it back to the Home Office within 5 working days of getting your certificate of British citizenship. If you do not return your permit within 5 working days you’ll be fined up to £1,000. Please see your home office invitation letter for information on how and where to post the permit to or check [gov.uk](https://www.gov.uk/apply-citizenship-indefinite-leave-to-remain/after-you-get-your-certificate).
+If you still have a Home Office issued immigration document, such as a biometric residence card, you must destroy it after you have attended your citizenship ceremony by cutting the immigration document into pieces. Please make sure you cut through your personal details, the royal coat of arms and the gold biometric chip (if your document has one).
 
 
 ## Applying for a passport
